@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "108066258444",
+    "project_id": "smart-mailbox-b6a45",
+    "storage_bucket": "smart-mailbox-b6a45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:108066258444:android:06a13ede9ac5d19333b829",
+        "android_client_info": {
+          "package_name": "com.example.smartmailbox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFzDOLbNPJmcMti5SZJAYThkZwLqKcDgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Smart Mailbox",
+    "slug": "smart-mailbox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.example.smartmailbox",
+      "googleServicesFile": "./google-services.json"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.smartmailbox",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-asset",
+      "@react-native-firebase/app",
+      "@react-native-firebase/auth",
+      "@react-native-firebase/messaging"
+    ]
+  }
+}
